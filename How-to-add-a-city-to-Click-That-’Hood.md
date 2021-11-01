@@ -1,9 +1,3 @@
-(Any problems with these instructions? Contact click-that-hood@codeforamerica.org).
-
-
----
----
-
 ### 1. Find a file with neighborhood boundaries
 
 Search for an open data portal for your city. Try to find a file with neighborhood boundaries, often referred to as a “shapefile.” It’s most often in the SHP, KML or GeoJSON format (or very often a ZIP archive containing a number of files inside; you don’t have to unpack it).
@@ -12,10 +6,6 @@ Search for an open data portal for your city. Try to find a file with neighborho
 ---
 
 ### 2. Check and process the neighborhood file
-
-If you can’t code, send the file and the URL to the page you got it from to us at [click-that-hood@codeforamerica.org](click-that-hood@codeforamerica.org). You’re done.
-
-If you know how to code, read on…
 
 **2.1. Upload the neighborhood file to CartoDB**
 
@@ -50,7 +40,7 @@ Export the data to a GeoJSON file by using *Edit > Export…* in the upper right
 
 ### 3. Add the neighborhood data to the game
 
-3.1. Clone the Click That ’Hood repository on GitHub and set it up on your machine using [these instructions](https://github.com/codeforamerica/click_that_hood/blob/master/README.md).
+3.1. Clone the Click That ’Hood repository on GitHub and set it up on your machine using [these instructions](https://github.com/codeforgermany/click_that_hood/blob/master/README.md).
 
 3.2. Test whether the game works correctly by going to http://127.0.0.1:8020
 
@@ -69,7 +59,7 @@ Export the data to a GeoJSON file by using *Edit > Export…* in the upper right
 
 4.2. Choose your city, start a difficult game, and finish it once.
 
-If you see any weirdness or unexpected issues, [let us know](mailto:click-that-hood@codeforamerica.org). 
+If you see any weirdness or unexpected issues, [let us know](https://github.com/codeforgermany/click_that_hood/issues).
 
 ---
 ---
